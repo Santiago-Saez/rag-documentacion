@@ -1,0 +1,22 @@
+[
+  {"id": 1, "pregunta": "¿En qué puerto escucha DocuBase por defecto?", "respuesta_esperada": "En el puerto 8000.", "keywords": ["8000"], "answerable": true, "fuente": "01-instalacion"},
+  {"id": 2, "pregunta": "¿Cuánta memoria RAM mínima necesita DocuBase?", "respuesta_esperada": "2 GB de RAM y 500 MB de disco.", "keywords": ["2 gb", "500 mb"], "answerable": true, "fuente": "01-instalacion"},
+  {"id": 3, "pregunta": "¿Qué comando inicializa DocuBase en Linux?", "respuesta_esperada": "docubase init --port 8000", "keywords": ["docubase init", "8000"], "answerable": true, "fuente": "01-instalacion"},
+  {"id": 4, "pregunta": "¿Cómo verifico que la instalación funciona?", "respuesta_esperada": "Con curl http://localhost:8000/health que devuelve {\"status\": \"ok\"}.", "keywords": ["curl", "health", "ok"], "answerable": true, "fuente": "01-instalacion"},
+  {"id": 5, "pregunta": "¿Dónde está el archivo config.yaml en Linux?", "respuesta_esperada": "En /etc/docubase/config.yaml.", "keywords": ["/etc/docubase/config.yaml"], "answerable": true, "fuente": "02-configuracion"},
+  {"id": 6, "pregunta": "¿Cuál es el valor por defecto de max_workers?", "respuesta_esperada": "4, con un máximo recomendado de 8.", "keywords": ["4"], "answerable": true, "fuente": "02-configuracion"},
+  {"id": 7, "pregunta": "¿Qué variable de entorno sustituye al puerto?", "respuesta_esperada": "APP_PORT.", "keywords": ["app_port"], "answerable": true, "fuente": "02-configuracion"},
+  {"id": 8, "pregunta": "¿Cómo busco documentos con la API y cuál es el límite máximo?", "respuesta_esperada": "GET /v1/buscar?q=...&limit=..., por defecto 20 y máximo 100.", "keywords": ["/v1/buscar", "20", "100"], "answerable": true, "fuente": "03-api"},
+  {"id": 9, "pregunta": "¿Cómo me autentico en la API?", "respuesta_esperada": "Con la cabecera Authorization: Bearer <TOKEN>.", "keywords": ["bearer", "authorization"], "answerable": true, "fuente": "03-api"},
+  {"id": 10, "pregunta": "¿Cuál es el límite de ritmo de la API y qué error da al superarlo?", "respuesta_esperada": "100 peticiones por minuto por token; error 429.", "keywords": ["100", "429"], "answerable": true, "fuente": "03-api"},
+  {"id": 11, "pregunta": "¿Cuál es el tamaño máximo de archivo que acepta la API?", "respuesta_esperada": "10 MB; por encima devuelve 413.", "keywords": ["10 mb", "413"], "answerable": true, "fuente": "03-api"},
+  {"id": 12, "pregunta": "¿Qué comando crea una copia de seguridad?", "respuesta_esperada": "docubase backup --dest /var/backups/docubase.", "keywords": ["docubase backup", "/var/backups/docubase"], "answerable": true, "fuente": "04-mantenimiento"},
+  {"id": 13, "pregunta": "¿Cuántos días se conservan las copias de seguridad?", "respuesta_esperada": "30 días.", "keywords": ["30"], "answerable": true, "fuente": "04-mantenimiento"},
+  {"id": 14, "pregunta": "¿Qué significa el error E101 y cómo se resuelve?", "respuesta_esperada": "E101: el puerto 8000 ya está en uso; liberar el puerto o usar --port 8001.", "keywords": ["e101", "8000"], "answerable": true, "fuente": "04-mantenimiento"},
+  {"id": 15, "pregunta": "¿Qué roles existen y para cuál es obligatorio el MFA?", "respuesta_esperada": "Roles admin, editor y lector; MFA obligatorio para admin.", "keywords": ["admin", "editor", "lector", "mfa"], "answerable": true, "fuente": "05-seguridad"},
+  {"id": 16, "pregunta": "¿Cada cuánto rotan las claves API y qué cifrado se usa en reposo?", "respuesta_esperada": "Cada 90 días; AES-256 en reposo y TLS 1.2+ en tránsito.", "keywords": ["90", "aes-256"], "answerable": true, "fuente": "05-seguridad"},
+  {"id": 17, "pregunta": "¿Cuánto cuesta el plan Pro, cuántos documentos incluye y cuál es su SLA?", "respuesta_esperada": "29 euros/mes, hasta 10000 documentos, SLA 99.9%.", "keywords": ["29", "10000", "99.9"], "answerable": true, "fuente": "06-facturacion"},
+  {"id": 18, "pregunta": "¿Cuál es la capital de Francia?", "respuesta_esperada": "No lo sé con el contexto disponible.", "keywords": [], "answerable": false, "fuente": ""},
+  {"id": 19, "pregunta": "¿Me das una receta de tortilla de patatas?", "respuesta_esperada": "No lo sé con el contexto disponible.", "keywords": [], "answerable": false, "fuente": ""},
+  {"id": 20, "pregunta": "¿Cómo migro de MySQL a Postgres?", "respuesta_esperada": "No lo sé con el contexto disponible.", "keywords": [], "answerable": false, "fuente": ""}
+]
